@@ -1,0 +1,6 @@
+void Menu();
+void IngresoProductos(char P[][30], float Precios[], int n);
+void CalculoDeInventario(float Precios[], int n);
+void ProductoMasCaroYBarato(char Productos[][30], float Precios[], int n);
+void CalcularPromedio(float Precios[], int n);
+void Productospornombre(char Busqueda[30], char P[][30], float Precios[], int n);
